@@ -22,20 +22,47 @@ A lightweight, zero-dependency, single-file custom node for ComfyUI that integra
 ## 📂 Installation
 
 1. Navigate to your ComfyUI custom nodes directory:
+
    ```bash
    cd ComfyUI/custom_nodes/
-   
-2. Create a folder named comfyui-local-lm.
+   ```
 
-3. Save the __init__.py script inside that folder.
+2. Clone this repository:
 
-Your final layout will look exactly like this:
+   ```bash
+   git clone https://github.com/aruxdev-oss/comfyui-local-lm.git
+   ```
 
-custom_nodes/comfyui-local-lm/
-├── pyproject.toml
-└── __init__.py
+3. Restart ComfyUI.
 
-Restart ComfyUI.
+---
+
+## 📂 Manual Installation (Alternative)
+
+If you do not have Git installed, you can install it manually:
+
+1. Navigate to your ComfyUI custom nodes directory:
+
+   ```bash
+   cd ComfyUI/custom_nodes/
+   ```
+
+2. Create a folder named `comfyui-local-lm`.
+
+3. Download and save the project files inside that folder.
+
+Your final layout should look like this:
+
+```text
+custom_nodes/
+└── comfyui-local-lm/
+    ├── pyproject.toml
+    └── __init__.py
+```
+
+4. Restart ComfyUI.
+
+---
 
 🔧 Node Layout & Configurations
 Inputs
