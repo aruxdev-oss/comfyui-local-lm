@@ -1,0 +1,192 @@
+{
+  "id": "2af50a2e-749a-4f9a-ad0d-687fe05fcbbe",
+  "revision": 0,
+  "last_node_id": 34,
+  "last_link_id": 51,
+  "nodes": [
+    {
+      "id": 12,
+      "type": "PreviewAny",
+      "pos": [
+        -804.7109924961253,
+        868.9745673942266
+      ],
+      "size": [
+        560,
+        660
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 47
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewAny",
+        "cnr_id": "comfy-core",
+        "ver": "0.21.0"
+      },
+      "widgets_values": [
+        null,
+        null,
+        false
+      ]
+    },
+    {
+      "id": 14,
+      "type": "LoadImage",
+      "pos": [
+        -1584.40980002602,
+        863.4782540836447
+      ],
+      "size": [
+        282.75,
+        339.59375
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            51
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "example.png",
+        "image"
+      ]
+    },
+    {
+      "id": 34,
+      "type": "LlamaCppVisionMultiImage",
+      "pos": [
+        -1249.3749789150195,
+        865.4434681747222
+      ],
+      "size": [
+        400,
+        407.5625
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 51
+        },
+        {
+          "name": "image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "image_3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "image_4",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "final_response",
+          "type": "STRING",
+          "links": [
+            47
+          ]
+        },
+        {
+          "name": "thinking_process",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LlamaCppVisionMultiImage"
+      },
+      "widgets_values": [
+        "http://localhost:8080/v1/chat/completions",
+        "your-api-key-here",
+        "ask anything",
+        "can you write new flux prompt for txt to img based on flux model\n",
+        ""
+      ]
+    }
+  ],
+  "links": [
+    [
+      47,
+      34,
+      0,
+      12,
+      0,
+      "STRING"
+    ],
+    [
+      51,
+      14,
+      0,
+      34,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1.1859536650996036,
+      "offset": [
+        2179.4195129672144,
+        -584.469392587423
+      ]
+    },
+    "frontendVersion": "1.45.15",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

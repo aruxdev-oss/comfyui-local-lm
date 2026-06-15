@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-local-lm"
+description = "Connects ComfyUI to local llama.cpp server with multi-image inputs and <think> block extraction."
+version = "1.0.0"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/yourusername/comfyui-local-lm"
+
+[comfyui]
+author = "Your Name"
+title = "Llama.cpp Vision & Think Separator"
+sidebar = true
